@@ -1,0 +1,119 @@
+/* 📌 Conteneur global */
+.container {
+  max-width: 900px;
+  margin: 20px auto;
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* 🏷️ Titres */
+.title {
+  text-align: center;
+  color: #34495e;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+/* 🔎 Barre de recherche */
+.search-bar {
+  width: 100%;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  margin-bottom: 25px;
+  font-size: 16px;
+}
+
+/* 📂 Cartes */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(330px, 1fr));
+  gap: 15px;
+}
+
+.card {
+  background: #fff;
+  border-radius: 10px;
+  padding: 15px 20px;
+  border: 1px solid #ddd;
+  transition: 0.3s;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.08);
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 10px rgba(0,0,0,0.15);
+}
+
+/* 📝 Description */
+.desc {
+  font-size: 14px;
+  color: #555;
+}
+
+/* 📅 Détails */
+.details {
+  margin: 10px 0;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 14px;
+}
+
+/* 🔢 Statuts colorés */
+.accepted {
+  color: #27ae60;
+  font-weight: bold;
+}
+.pending {
+  color: #f39c12;
+  font-weight: bold;
+}
+.refused {
+  color: #e74c3c;
+  font-weight: bold;
+}
+
+/* 🎛️ Boutons */
+.actions {
+  margin-top: 10px;
+  display: flex;
+  gap: 10px;
+}
+
+.btn {
+  flex: 1;
+  padding: 8px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+  color: #fff;
+  transition: 0.2s ease;
+}
+
+.like {
+  background-color: #3498db;
+}
+.like:hover {
+  background-color: #21618c;
+}
+
+.fav {
+  background-color: #e67e22;
+}
+.fav:hover {
+  background-color: #af5c1e;
+}
+
+/* ⭐ Favoris */
+.favorites {
+  list-style: none;
+  padding-left: 0;
+  margin-top: 10px;
+}
+.favorites li {
+  background: #ecf0f1;
+  padding: 8px;
+  border-radius: 5px;
+  margin-bottom: 5px;
+}
