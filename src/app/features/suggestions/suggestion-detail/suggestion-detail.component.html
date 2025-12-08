@@ -1,0 +1,9 @@
+<div *ngIf="suggestion" class="detail-card">
+  <h2>{{ suggestion.title }}</h2>
+  <p><strong>Description:</strong> {{ suggestion.description }}</p>
+  <p><strong>Catégorie:</strong> {{ suggestion.category }}</p>
+  <p><strong>Date:</strong> {{ suggestion.date | date:'fullDate' }}</p>
+  <p><strong>Status:</strong> <span [ngClass]="{'open': suggestion.status==='open', 'closed': suggestion.status==='closed'}">{{ suggestion.status }}</span></p>
+  <p *ngIf="suggestion.likes !== undefined"><strong>Likes:</strong> {{ suggestion.likes }} ❤️</p>
+  <button (click)="backToList()">← Retour à la liste</button>
+</div>

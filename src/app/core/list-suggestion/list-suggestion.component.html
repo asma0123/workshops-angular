@@ -34,6 +34,7 @@
         <div class="actions" *ngIf="s.status !== 'refusee'">
           <button class="btn like" (click)="incrementLike(s)">👍 Like ({{ s.likes }})</button>
           <button class="btn fav" (click)="addToFavorites(s)">⭐ Favori</button>
+          <button class="btn details" [routerLink]="['/suggestions', s.id]">📄 Détails</button>
         </div>
       </ng-container>
     </div>

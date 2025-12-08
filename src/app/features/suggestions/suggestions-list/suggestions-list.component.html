@@ -1,0 +1,14 @@
+<h3 class="list-title">Liste des Suggestions</h3>
+
+<div class="suggestions-container">
+  <div class="suggestion-card" *ngFor="let s of suggestions">
+    <div class="card-header">
+      <h4>{{ s.title }}</h4>
+      <span class="status" [ngClass]="{'open': s.status==='open', 'closed': s.status==='closed'}">{{ s.status }}</span>
+    </div>
+    <p><strong>Catégorie:</strong> {{ s.category }}</p>
+    <p><strong>Date:</strong> {{ s.date | date:'mediumDate' }}</p>
+    <p *ngIf="s.likes !== undefined"><strong>Likes:</strong> {{ s.likes }} ❤️</p>
+    <button (click)="goToDetails(s.id)">Voir Détails</button>
+  </div>
+</div>
